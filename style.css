@@ -1,0 +1,50 @@
+h1{
+    color: red;
+}
+
+h2{
+    color: rgb(47, 255, 50);
+}
+
+#span1{
+    text-decoration: line-through;
+}
+#span2{
+    background-color: yellow;
+    font-weight: bold;
+}
+.olList{
+    
+}
+
+#li4{
+    font-style: italic;
+    text-decoration: underline;
+    
+}
+
+.listItem{
+    letter-spacing: 5px;
+    color: brown;
+}
+
+.myColor{
+     color: brown;
+    letter-spacing: 5px;
+}
+
+.mypara{
+    font-size: xx-small;
+    color: brown;
+}
+
+.para2{
+    color: brown;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.MyLink{
+    background-color: yellow;
+    color: brown;
+}
